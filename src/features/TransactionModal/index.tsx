@@ -80,7 +80,7 @@ export default function TransactionModal({
   >(
     assetOrLiabilityOrEquity
       .map((item) => item.id)
-      .includes(form.getValues("creditItemId"))
+      .includes(form.getValues("debitItemId"))
       ? "transfer"
       : "expense"
   );
